@@ -1,0 +1,27 @@
+[2026-07-13 14:31:26] MainForm Initialization
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at TaTU_CS_CLMS.Controls.DashboardCard.OnLayout(LayoutEventArgs levent) in C:\Users\mercy\TaTU-CS-CLMS\Controls\DashboardCard.vb:line 94
+   at System.Windows.Forms.Control.PerformLayout(LayoutEventArgs args)
+   at System.Windows.Forms.Control.set_Padding(Padding value)
+   at TaTU_CS_CLMS.Controls.DashboardCard..ctor() in C:\Users\mercy\TaTU-CS-CLMS\Controls\DashboardCard.vb:line 52
+   at TaTU_CS_CLMS.Forms.MainForm.CreateCard(String title, Int32 value, String description, Image icon) in C:\Users\mercy\TaTU-CS-CLMS\Forms\MainForm.vb:line 85
+   at TaTU_CS_CLMS.Forms.MainForm.LoadDashboard() in C:\Users\mercy\TaTU-CS-CLMS\Forms\MainForm.vb:line 58
+   at TaTU_CS_CLMS.Forms.MainForm..ctor(User user) in C:\Users\mercy\TaTU-CS-CLMS\Forms\MainForm.vb:line 21
+
+[2026-07-13 14:31:49] UI Thread Exception
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at TaTU_CS_CLMS.Controls.DashboardCard.OnLayout(LayoutEventArgs levent) in C:\Users\mercy\TaTU-CS-CLMS\Controls\DashboardCard.vb:line 94
+   at System.Windows.Forms.Control.PerformLayout(LayoutEventArgs args)
+   at System.Windows.Forms.Control.System.Windows.Forms.Layout.IArrangedElement.PerformLayout(IArrangedElement affectedElement, String affectedProperty)
+   at System.Windows.Forms.Control.set_Padding(Padding value)
+   at TaTU_CS_CLMS.Controls.DashboardCard..ctor() in C:\Users\mercy\TaTU-CS-CLMS\Controls\DashboardCard.vb:line 52
+   at TaTU_CS_CLMS.Forms.MainForm.CreateCard(String title, Int32 value, String description, Image icon) in C:\Users\mercy\TaTU-CS-CLMS\Forms\MainForm.vb:line 85
+   at TaTU_CS_CLMS.Forms.MainForm.LoadDashboard() in C:\Users\mercy\TaTU-CS-CLMS\Forms\MainForm.vb:line 58
+   at TaTU_CS_CLMS.Forms.MainForm.btnDashboard_Click(Object sender, EventArgs e) in C:\Users\mercy\TaTU-CS-CLMS\Forms\MainForm.vb:line 236
+   at System.Windows.Forms.Button.OnClick(EventArgs e)
+   at System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   at System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message& m)
+   at System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)
+

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "3qzwH/XJYyg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mercy\\TaTU-CS-CLMS\\TaTU-CS-CLMS.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mercy\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.118\\stub.system.data.sqlite.core.netstandard.1.0.118.nupkg.sha512",
+    "C:\\Users\\mercy\\.nuget\\packages\\system.data.sqlite.core\\1.0.118\\system.data.sqlite.core.1.0.118.nupkg.sha512"
+  ],
+  "logs": []
+}
